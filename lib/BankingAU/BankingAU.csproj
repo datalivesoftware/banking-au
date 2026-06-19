@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net481</TargetFramework>
+    <TargetFramework>net48</TargetFramework>
     <AssemblyTitle>Banking.AU</AssemblyTitle>
     <Product>Banking.AU</Product>
     <Configurations>Debug;Release</Configurations>
